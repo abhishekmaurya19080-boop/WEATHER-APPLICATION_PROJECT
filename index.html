@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF‑8" />
+  <meta name="viewport" content="width=device‑width, initial‑scale=1" />
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Weather Checker</h1>
+    <form id="weather‑form" autocomplete="off">
+      <input
+        type="text"
+        id="city"
+        value="London"
+        placeholder="Enter city name"
+        required
+      />
+      <button type="submit">Get Weather</button>
+    </form>
+    <div id="weather-card">
+      <div id="location"></div>
+      <div id="localtime"></div>
+      <img id="icon" alt="" />
+      <div id="temp"></div>
+      <div id="condition"></div>
+      <div>
+        Humidity: <span id="humidity"></span>%, Wind: <span id="wind"></span> kph
+      </div>
+      <div id="error" role="alert"></div>
+    </div>
+    <div class="credits">
+      Powered by <a href="https://www.weatherapi.com/" target="_blank">WeatherAPI.com</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
